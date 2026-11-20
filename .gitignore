@@ -1,0 +1,10 @@
+.idea
+
+electronics/~*.lck
+/electronics/*.kicad_prl
+/electronics/_autosave-*
+electronics/*-backups
+electronics/.history
+
+electronics/lib/external/*.bak
+/electronics/jlcpcb/project.db

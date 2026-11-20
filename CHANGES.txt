@@ -1,0 +1,1 @@
+2026-11-20  Initialized the PICnUSB hardware repository layout and licence documentation.

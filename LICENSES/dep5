@@ -1,0 +1,125 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: PICnUSB Hardware
+Source: https://github.com/PICnUSB-Org/PICnUSB-hardware
+
+Files: .gitignore
+ AUTHORS.MD
+ CHANGES.txt
+ CONTRIBUTING.md
+ NOTICE
+ README.MD
+ THIRD-PARTY-NOTICES.md
+ docs/images/.gitkeep
+ docs/images/picnusb-board-render-back.png
+ docs/images/picnusb-board-render.png
+ electronics/exports/.gitkeep
+ electronics/lib/external/footprints-maxeelabs.pretty/.gitkeep
+ electronics/lib/external/footprints-oshw.pretty/.gitkeep
+ electronics/lib/external/footprints-snapeda.pretty/.gitkeep
+ electronics/lib/external/models-snapeda/.gitkeep
+ electronics/MCU.kicad_sch
+ electronics/exports/schematic.pdf
+ electronics/fp-lib-table
+ electronics/peripherals.kicad_sch
+ electronics/pic-n-usb.kicad_pcb
+ electronics/pic-n-usb.kicad_pro
+ electronics/pic-n-usb.kicad_sch
+ electronics/sym-lib-table
+ electronics/usb-input.kicad_sch
+ electronics/jlcpcb/gerber/pic-n-usb-CuBottom.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-CuIn1.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-CuIn2.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-CuTop.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-EdgeCuts.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-MaskBottom.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-MaskTop.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-NPTH-drl_map.pdf
+ electronics/jlcpcb/gerber/pic-n-usb-NPTH.drl
+ electronics/jlcpcb/gerber/pic-n-usb-PTH-drl_map.pdf
+ electronics/jlcpcb/gerber/pic-n-usb-PTH.drl
+ electronics/jlcpcb/gerber/pic-n-usb-PasteBottom.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-PasteTop.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-SilkBottom.gbr
+ electronics/jlcpcb/gerber/pic-n-usb-SilkTop.gbr
+ electronics/jlcpcb/production_files/BOM-pic-n-usb.csv
+ electronics/jlcpcb/production_files/CPL-pic-n-usb.csv
+ electronics/jlcpcb/production_files/GERBER-pic-n-usb.zip
+Copyright: 2026 Maxim Pavlov (MaxEELabs)
+License: CERN-OHL-S-2.0
+X-PICnUSB-Section: cern-ohl-s-2.0
+X-PICnUSB-Block: original-source
+Comment:
+ This source describes Open Hardware and is licensed under CERN-OHL-S v2.
+ You may redistribute and modify this source and make products using it under
+ the terms of CERN-OHL-S v2 (https://ohwr.org/cern_ohl_s_v2.txt).
+ This source is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING
+ OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE.
+ Please see CERN-OHL-S v2 for applicable conditions.
+ Source location: https://github.com/PICnUSB-Org/PICnUSB-hardware
+
+Files: LICENCE
+Copyright: 2020 CERN
+License: CERN-OHL-S-2.0
+X-PICnUSB-Section: cern-ohl-s-2.0
+X-PICnUSB-Block: licence-text
+Comment: Complete unmodified CERN Open Hardware Licence Version 2 - Strongly Reciprocal text.
+
+Files: LICENSES/dep5
+Copyright: 2026 Maxim Pavlov (MaxEELabs)
+License: CERN-OHL-S-2.0
+X-PICnUSB-Section: cern-ohl-s-2.0
+X-PICnUSB-Block: project-metadata
+
+Files: LICENSES/dep5.py
+Copyright: 2026 PSU-EXT Authors
+License: CERN-OHL-S-2.0
+X-PICnUSB-Section: cern-ohl-s-2.0
+X-PICnUSB-Block: dep5-helper
+Comment: Adapted from PSU-EXT Hardware on 2026-11-20.
+
+Files: LICENSES/CC-BY-SA-4.0.txt
+Copyright: 2026 PSU-EXT Authors
+License: CC0-1.0
+X-PICnUSB-Section: cc0-1.0
+X-PICnUSB-Block: cc-by-sa-license-reference
+Comment: Reference to the canonical CC BY-SA 4.0 legal code.
+
+License: CERN-OHL-S-2.0
+ The complete, unmodified CERN-OHL-S v2 text is provided in LICENCE.
+
+License: CC0-1.0
+ The CC0 1.0 Universal legal code is provided at
+ https://creativecommons.org/publicdomain/zero/1.0/legalcode.
+
+Files: electronics/lib/external/footprints-maxeelabs.pretty/logo_20x11.2mm.kicad_mod
+Copyright: 2026 Maxim Pavlov
+License: LicenseRef-MaxEELabs-Logo-Proprietary
+X-PICnUSB-Section: proprietary
+X-PICnUSB-Block: maxeelabs-logo
+Comment:
+ The MaxEELabs logo is excluded from CERN-OHL-S v2. No licence to use, copy,
+ modify, distribute, or otherwise exploit the logo is granted. All rights are
+ reserved by Maxim Pavlov, subject only to rights that cannot be excluded by law.
+
+Files: electronics/lib/external/footprints-snapeda.pretty/HRO_TYPE-C-31-M-12.kicad_mod
+ electronics/lib/external/models-snapeda/TYPE-C-31-M-12.step
+ electronics/lib/external/symbols-snapeda.kicad_sym
+Copyright: SnapMagic Search and applicable component manufacturers
+License: CC-BY-SA-4.0
+X-PICnUSB-Section: cc-by-sa-4.0
+X-PICnUSB-Block: snapmagic-design-files
+Comment:
+ Separately licensed SnapMagic Design Files. Additional permission: SnapMagic
+ Design Exception 1.0, https://www.snapeda.com/about/terms/.
+ See THIRD-PARTY-NOTICES.md for source and attribution.
+
+License: CC-BY-SA-4.0
+ The canonical CC BY-SA 4.0 legal code is provided at
+ https://creativecommons.org/licenses/by-sa/4.0/legalcode.
+
+License: LicenseRef-MaxEELabs-Logo-Proprietary
+ All rights reserved. The MaxEELabs logo is not licensed under CERN-OHL-S v2
+ or any other open-source licence in this repository. No permission is granted
+ to use, copy, modify, distribute, or otherwise exploit the logo. This does
+ not restrict the rights granted under CERN-OHL-S v2 for the separate technical
+ design source, and does not limit rights that cannot be excluded by law.

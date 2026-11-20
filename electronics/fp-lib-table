@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "snapeda-footprints") (type "KiCad") (uri "${KIPRJMOD}/lib/external/footprints-snapeda.pretty") (options "") (descr "USB connector footprint"))
+	(lib (name "footprints-maxeelabs") (type "KiCad") (uri "${KIPRJMOD}/lib/external/footprints-maxeelabs.pretty") (options "") (descr "MaxEELabs logo"))
+)
