@@ -8,3 +8,17 @@ electronics/.history
 
 electronics/lib/external/*.bak
 /electronics/jlcpcb/project.db
+
+# FreeCAD backups, temporary saves, and lock files
+/housing/keychain/*.[Ff][Cc][Ss][Tt][Dd][0-9]*
+/housing/keychain/*.[Ff][Cc][Bb][Aa][Kk]
+/housing/keychain/*.[Ff][Cc][Bb][Aa][Kk].[Ff][Cc][Ss][Tt][Dd]
+/housing/keychain/*.[Ff][Cc][Ss][Tt][Dd].*
+/housing/keychain/*.[Ff][Cc][Ss][Tt][Dd]~
+/housing/keychain/*.lock
+/housing/keychain/*.lck
+
+# Local render outputs
+/housing/keychain/render/*
+!/housing/keychain/render/PICnUSB-housing-assembled.png
+!/housing/keychain/render/PICnUSB-housing-exploded.png
